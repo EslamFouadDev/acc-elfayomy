@@ -362,7 +362,7 @@ section {
   border-radius: 72px 24px 72px 24px;
   -webkit-border-radius: 72px 24px 72px 24px;
   -moz-border-radius: 72px 24px 72px 24px;
-  padding-inline: var(--space-64);
+  padding-inline: var(--space-32);
   padding-block: var(--space-48);
   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
 }
