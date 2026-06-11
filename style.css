@@ -4,7 +4,7 @@
   font-family: "Cairo";
   font-style: normal;
   font-weight: 400;
-  src: url("/fonts/cairo-v31-arabic_latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url("fonts/cairo-v31-arabic_latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 /* cairo-700 - arabic_latin */
 @font-face {
@@ -12,7 +12,7 @@
   font-family: "Cairo";
   font-style: normal;
   font-weight: 700;
-  src: url("/fonts/cairo-v31-arabic_latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url("fonts/cairo-v31-arabic_latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
 /* =================== */
